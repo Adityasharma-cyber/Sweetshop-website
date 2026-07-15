@@ -11,7 +11,7 @@ A responsive and visually appealing Sweet Shop Website built using HTML and CSS.
 * Contact section
 * Clean and modern UI
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * HTML5
 * CSS3 (Internal CSS)
@@ -20,7 +20,7 @@ A responsive and visually appealing Sweet Shop Website built using HTML and CSS.
 
 1. Download or clone this repository.
 2. Open the project folder.
-3. Double-click `index.html` or open it in your browser.
+3. Double-click index.html or open it in your browser.
 
 ##  Purpose
 
@@ -37,7 +37,7 @@ This project was created to practice front-end web development and improve HTML 
 
 https://adityasharma-cyber.github.io/Sweetshop-website/
 
-## 👨‍💻 Author
+##  Author
 
 **Aditya sharma**
 <br>
