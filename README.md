@@ -33,6 +33,10 @@ This project was created to practice front-end web development and improve HTML 
 * Add product search and filtering.
 * Improve animations and responsiveness.
 
+## Live demo
+
+https://adityasharma-cyber.github.io/Sweetshop-website/
+
 ## 👨‍💻 Author
 
 **Aditya sharma**
