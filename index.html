@@ -1,0 +1,549 @@
+// Author - Aditya sharma
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+Homepage
+</title>
+<style>
+header{
+width:100%;
+height:50px;
+float:left;
+box-sizing:border-box;
+padding:6px;
+}
+
+body{
+padding:0;
+margin:0;
+}
+
+#brand_name{
+padding:0;
+margin:0;
+font-family:Bahnschrift SemiBold;
+float:left;
+margin-left:24px;
+}
+
+#tag_line{
+float:right;
+padding:0;
+margin:0;
+margin-top:10px;
+font-family:Bradley Hand ITC;
+font-weight:bold;
+margin-right:24px;
+}
+
+nav{
+width:100%;
+height:106px;
+background-color:blue;
+float:left;
+box-sizing:border-box;
+padding:30px;
+}
+
+#search{
+width:400px;
+height:40px;
+float:left;
+box-sizing:border-box;
+border:none;
+font-size:16px;
+padding:10px;
+}
+
+#search_btn{
+width:100px;
+height:40px;
+float:left;
+box-sizing:border_box;
+border:none;
+margin-left:5px;
+font-size:16px;
+}
+
+#menu_table
+{
+width:600px;
+height:40px;
+float:right;
+box-sizing:border-box;
+}
+
+#menu_item{
+background-color:white;
+width:20%;
+text-align:center;
+}
+
+a{
+text-decoration:none;
+color:black;
+font-family:Bahnschrift SemiBold;
+}
+
+section{
+width:100%;
+height:1650px;
+float:left;
+border-width:1px;
+border-style:solid;
+border-color:blue;
+box-sizing:border-box;
+padding:30px;
+}
+
+#venue{
+float:left;
+}
+
+#phone{
+float:right;
+}
+
+#popular_sweets{
+width:590px;
+height:520px;
+box-sizing:border-box;
+background-color:black;
+margin-top:30px;
+margin-right:200px;
+float:left;
+}
+
+#popular_sweets_title{
+color:white;
+text-align:center;
+font-size:35px;
+font-family:Bradley Hand ITC;
+margin:0;
+padding:0;
+}
+
+#sweet_a{
+width:220px;
+height:420px;
+float:left;
+margin:20px;
+border-width:5px;
+border-style:solid;
+border-color:white;
+box-sizing:border-box;
+}
+
+#sweet{
+width:300px;
+height:200px;
+float:right;
+margin-top:20px;
+margin-right:19px;
+border-width:5px;
+border-style:solid;
+border-color:white;
+box-sizing:border-box;
+}
+
+#rate_list{
+width:400px;
+height:520px;
+float:right;
+margin-top:30px;
+box-sizing:border-box;
+}
+
+#rate_header{
+height:50px;
+background-color:black;
+color:white;
+text-align:center;
+font-family:Bahnschrift SemiBold;
+font-size:20px;
+}
+
+#rate_content{
+background-color:blue;
+}
+
+#s_name{
+color:white;
+font-family:Bahnschrift SemiBold;
+font-size:17px;
+padding:10px;
+border-bottom-width:2px;
+border-bottom-style:solid;
+border-bottom-color:white;
+}
+
+#rate{
+list-style:none;
+}
+
+fieldset{
+width:561px;
+height:530px;
+float:left;
+margin-top:50px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+padding:10px;
+}
+
+legend{
+font-family:Georgia;
+font-size:25px;
+font-weight:bold;
+}
+
+#order_online{
+font-size:17px;
+font-family:Georgia;
+}
+
+#order_input{
+width:100%;
+height:35px;
+box-sizing:border-box;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+margin-top:5px;
+}
+
+textarea{
+width:100%;
+height:100px;
+box-sizing:border-box;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+}
+
+#submit_btn{
+padding:10px;
+font-size:15px;
+float:right;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+background-color:white;
+}
+
+#abt_us{
+width:450px;
+height:540px;
+float:right;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+margin-top:66px;
+box-sizing:border-box;
+
+padding:20px;
+}
+
+#abt_title{
+text-align:center;
+font-family:century gothic;
+font-size:30px;
+}
+
+#abt_text{
+text-align:justify;
+font-family:sans-serif;
+line-height:25px;
+font-weight:bold;
+}
+
+#m_sweets{
+float:left;
+width:100%;
+box-sizing:border-box;
+}
+
+#more_sweets{
+text-align:center;
+font-family:century gothic;
+font-size:30px;
+}
+
+#sweets{
+width:218px;
+height:250px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+float:left;
+margin-right:45px;
+}
+
+#sweets_end{
+width:218px;
+height:250px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+float:left;
+}
+
+#sweet_pic{
+width:218px;
+height:250px;
+}
+
+#buy_btn{
+padding:10px;
+border-width:1px;
+border-style:solid;
+border-color:#ccc;
+width:100%;
+background-color:white;
+font-size:15px;
+font-family:Bahnschrift SemiBold;
+}
+
+footer{
+width:100%;
+height:250px;
+box-sizing:border-box;
+float:left;
+background-color:black;
+}
+
+#contact_us{
+width:400px;
+height:250px;
+box-sizing:border-box;
+float:left;
+padding:10px;
+padding-left:30px;
+}
+
+#social_link{
+width:300px;
+height:250px;
+box-sizing:border-box;
+float:right;
+}
+
+#contact_title{
+color:white;
+font-family:sans-serif;
+
+}
+
+#contact_detail{
+color:white;
+font-size:20px;
+font-family:Mangal (Body CS);
+margin:15px;
+font-style:normal;
+}
+
+#social_logo{
+width:50px;
+}
+
+#developer{
+float:left;
+color:white;
+font-family:century gothic;
+margin-top:210px;
+margin-left:120px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1 id="brand_name">Sweetshop.com</h1>
+<p id="tag_line">The Word's largest sweet & bakeries shop</p>
+</header>
+<nav>
+<form>
+<input type="search" name="search" placeholder="search sweets" id="search">
+<input type="submit" id="search_btn" value="Search">
+</form>
+
+<table id="menu_table">
+<tr>
+<td id="menu_item"><a href="index.html">Home</a></td>
+<td id="menu_item"><a href="sweets.html">Sweets</a></td>
+<td id="menu_item"><a href="sweets.html">Bakeries</a></td>
+<td id="menu_item"><a href="#abt_us">About us</a></td>
+<td id="menu_item"><a href="#contact_us">Contact us</a></td>
+</tr>
+</table>
+</nav>
+<section>
+<address id="venue">
+Venue : Here enter your shop address
+</address>
+<address id="phone">
+Order Online : here enter your shop number
+</address>
+<div id="popular_sweets">
+<h1 id="popular_sweets_title">Our Popular Sweets</h1>
+
+<img src="images/a.jpg" alt="a" id="sweet_a" />
+<img src="images/c.jpg" alt="c" id="sweet" />
+<img src="images/b.jpg" alt="d" id="sweet" />
+
+</div>
+
+<table id="rate_list">
+<tr>
+<td id="rate_header">Sweet Name</td>
+<td id="rate_header">Price</td>
+</tr>
+
+<tr>
+<td id="rate_content">
+<ol>
+<li id="s_name">Rasgulla</li>
+<li id="s_name">Jalebi</li>
+<li id="s_name">Barfi</li>
+<li id="s_name">Laddu</li>
+<li id="s_name">Cake</li>
+<li id="s_name">Kaju katli</li>
+<li id="s_name">kala jamun</li>
+<li id="s_name">besan laddu</li>
+<li id="s_name">Ghebar</li>
+<li id="s_name">Halwa</li>
+</ol>
+</td>
+<td id="rate_content">
+<ol id="rate">
+<li id="s_name">300/kg</li>
+<li id="s_name">200/kg</li>
+<li id="s_name">100/kg</li>
+<li id="s_name">200/kg</li>
+<li id="s_name">100/kg</li>
+<li id="s_name">100/kg</li>
+<li id="s_name">500/kg</li>
+<li id="s_name">400/kg</li>
+<li id="s_name">250/kg</li>
+<li id="s_name">150/kg</li>
+</ol>
+</td>
+</tr>
+</table>
+
+<fieldset id="frm_box">
+<legend>Order Online</legend>
+
+<form id="order_online">
+Buyer Name<br>
+<input type="text" name="name" id="order_input"><br><br>
+Mobile No.<br>
+<input type="number" name="mobile" id="order_input"><br><br>
+Choose Sweets<br>
+
+<select name="Choose_sweets" id="order_input"> 
+<option value="Select">Select</option>
+<option value="Rasgulla">Rasgulla</option>
+<option value="Jalebi">Jalebi</option>
+<option value="Barfi">Barfi</option>
+<option value="Laddu">Laddu</option>
+<option value="Cake">Cake</option>
+<option value="Kaju katli">Kaju katli</option>
+<option value="Kala jamun">Kala jamun</option>
+<option value="Besan laddu">Besan laddu</option>
+<option value="Ghebar">Ghebar</option>
+<option value="Halwa">Halwa</option>
+</select>
+
+<br><br>
+Quantity<br>
+<input type="text" Name="quantity" id="order_input">
+<br><br>
+
+Address<br>
+
+<textarea name="address"></textarea>
+<br><br>
+<input type="Submit" value="Order Now !" id="submit_btn">
+</form>
+</fieldset>
+
+<div id="abt_us">
+<h1 id="abt_title">About Us</h1>
+<hr>
+<p id="abt_text">
+Our sweet shop is not just a place to buy sweets, but a home of happiness and tradition. We believe that every sweet carries emotions, memories, and joy. Our aim is to deliver fresh, delicious, and high-quality sweets that make every festival, celebration, and special occasion more memorable.
+We use only the finest and pure ingredients such as pure ghee, fresh milk, premium dry fruits, and authentic flavors. Our experienced sweet makers prepare each sweet with care, following traditional recipes while also blending modern tastes. This ensures that our sweets are rich in flavor and consistent in quality.
+Customer satisfaction is our top priority. We maintain high standards of hygiene, honesty, and friendly service.🍬
+</p>
+</div>
+
+<div id="m_sweets">
+<h1 id="more_sweets">More Sweets</h1>
+</div>
+<div id="sweets">
+<img src="images/e.jpg" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="images/f.jpg" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="images/g.jpg" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now</button></a>
+</center>
+</div>
+
+<div id="sweets">
+<img src="images/h.jpg" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now</button></a>
+</center>
+</div>
+
+<div id="sweets_end">
+<img src="images/i.jpg" id="sweet_pic">
+<center>
+<a href="#frm_box"><button id="buy_btn">Buy Now</button></a>
+</center>
+</div>
+</section>
+<footer>
+<div id="contact_us">
+<h1 id="contact_title">Contact Us</h1>
+<address id="contact_detail">
+Website:sweetshop.com
+</address>
+<address id="contact_detail">
+phone no.:enter your no.
+</address id="contact_detail">
+<address id="contact_detail">
+Email id: enter your email address here
+</address>
+<address id="contact_detail">
+Address:Enter you address here
+</address>
+</div>
+<div id="developer">
+Developed By : Aditya sharma
+</div>
+<div id="social_link">
+<h1 id="contact_title">Follow Us</h1>
+<a href="#"><img src="images/fb.WEBP" id="social_logo"></a>
+<a href="#"><img src="images/ins.PNG" id="social_logo"></a>
+<a href="#"><<img src="images/li.WEBP" id="social_logo"></a>
+<a href="#"><<img src="images/tw.PNG" id="social_logo"></a>
+</div>
+</footer>
+</body>
+</html>
